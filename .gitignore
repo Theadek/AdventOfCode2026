@@ -1,0 +1,33 @@
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Compiled objects and libraries
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Executables and debug files
+*.exe
+*.out
+*.pdb
+*.ilk
+*.dSYM/
+
+# IDE and coverage artifacts
+.vs/
+.vscode/
+*.suo
+*.user
+*.gcda
+*.gcno
+*.gcov
+
+# Build outputs
+/build/
