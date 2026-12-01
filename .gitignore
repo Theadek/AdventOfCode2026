@@ -31,3 +31,6 @@ compile_commands.json
 
 # Build outputs
 /build/
+
+# Input files
+/inputs/
