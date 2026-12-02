@@ -1,5 +1,5 @@
 #include "AdventOfCode2026_01.h"
-// #include "AdventOfCode2026_02.h"
+#include "AdventOfCode2026_02.h"
 // #include "AdventOfCode2026_03.h"
 // #include "AdventOfCode2026_04.h"
 // #include "AdventOfCode2026_05.h"
